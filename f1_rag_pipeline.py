@@ -257,7 +257,7 @@ if __name__ == "__main__":
     faiss_ret, bm25_ret = build_retrievers(chunks)
     no_rag, rag = setup_chains(faiss_ret)
     
-    # Interaktív bemutató kérdés (tökéletes a videóhoz!)
+    # Kérdés
     demo_q = "What is the minimum mass of the car in Qualifying versus other sessions, and what happens if a Heat Hazard is declared?"
     print(f"\n--- ÉLŐ DEMÓ KÉRDÉS ---\nKérdés: {demo_q}\n")
     print("RAG Válasz:\n", rag.invoke(demo_q))
