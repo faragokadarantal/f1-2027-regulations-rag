@@ -16,7 +16,7 @@ Ez a projekt a *Mesterséges Intelligencia Alkalmazási Területei* tantárgy f�
 
 ### 1. Előfeltételek (Mindkét platformon)
 1. Telepítsd az [Ollama](https://ollama.com/) keretrendszert, és töltsd le a nyelvi modellt: ollama pull llama3.1:8b
-2. Helyezd el a hivatalos FIA 2027-es Section B [Sporting] és Section C [Technical] PDF dokumentumokat a projekt data/ mappájában.
+2. Helyezd el a hivatalos FIA 2027-es Section B [Sporting](https://www.fia.com/regulation/category/110) és Section C [Technical](https://www.fia.com/regulation/category/110) PDF dokumentumokat a projekt data/ mappájában.
 
 ### 2. macOS (Apple Silicon - M1/M2/M3/M4)
 A kód alapértelmezetten az Apple Silicon hardveres gyorsítását (device="mps") használja az embedding modellhez.
